@@ -61,7 +61,7 @@ x25519-dalek = { version = "2.0.0-rc.3", features = [
     "static_secrets",
     "zeroize",
 ] }
-curve25519-dalek = { version = "4.0.0-rc.3", features = [
+curve25519-dalek = { version = "5.1", features = [
     "precomputed-tables",
     "zeroize",
 ] }
