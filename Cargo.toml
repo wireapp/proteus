@@ -51,7 +51,7 @@ rand_chacha = "0.9"
 # Crypto
 zeroize = { version = "1.6", features = ["zeroize_derive"] }
 sha2 = "0.10"
-hkdf = "0.12"
+hkdf = "0.13"
 hmac = "0.12"
 chacha20 = "0.9"
 generic-array = "0.14"
