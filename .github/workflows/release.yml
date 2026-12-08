@@ -22,6 +22,6 @@ jobs:
       - name: Run tests (Native)
         run: cargo nextest run --release
       - name: Upload test results
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         with:
           files: target/nextest/default/junit.xml
